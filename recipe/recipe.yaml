@@ -1,6 +1,6 @@
 context:
   name: essreflectometry
-  version: "26.11.1"
+  version: "26.12.0"
   python_min: "3.12"
 
 package:
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/essreflectometry-${{ version }}.tar.gz
-  sha256: 8a4e561c486c2bac16c7524d5e46259511a58fbe575b2c4cc31d03ebfbf99d5f
+  sha256: 9cb2178b50e03c2d0742dca77267f58da2dd7de8f2ff848eefc847288e513f9f
 
 build:
   number: 0
